@@ -1,0 +1,29 @@
+name: mirror
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/mirror.yml'
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download site
+        run: |
+          B=https://apex-auto-motors-wr1i.netlify.app
+          mkdir -p assets/cars assets/3d
+          for f in index.html style.css data.js i18n.js app.js detail.js viewer3d.js assets/3d/ferrari.glb; do curl -fsSL "$B/$f" -o "$f"; done
+          for c in bmw3 corolla elantra lc300 mg5 mgzs p2008 p301 sportage tiggo tucson; do curl -fsSL "$B/assets/cars/$c.webp" -o "assets/cars/$c.webp"; done
+          sed -i 's#src="/data.js"#src="data.js"#; /href=.\/admin./d' index.html
+          sed -i '/\.netlify\/scripts\/hud/d' index.html
+          ls -l . assets/cars assets/3d
+      - name: Commit
+        run: |
+          git config user.name "Youseef Mostafa"
+          git config user.email "yuoseefmostafa33@gmail.com"
+          git add -A
+          git commit -m "Add Apex Auto Motors site" || echo nothing
+          git push
