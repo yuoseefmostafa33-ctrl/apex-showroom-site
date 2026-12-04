@@ -64,7 +64,7 @@ window.APEX_I18N = {
     "car.details": "Year",
     "inv.title": "The stock",
     "inv.sub":
-      "Sample cars and approximate Egyptian prices for the design. Real stock goes here.",
+      "Sample cars and approximate Egyptian prices.",
     "inv.all": "All",
     "inv.sedan": "Sedan",
     "inv.coupe": "Coupe",
@@ -113,7 +113,7 @@ window.APEX_I18N = {
     "wa.generic": "Hello Apex Auto Motors, I have a question.",
     "wa.form":
       "Hello Apex Auto Motors, my name is {name}. Phone: {phone}. Interested in: {car}.",
-    "foot.demo": "Design concept. Cars, specs and contact details are samples.",
+    "foot.demo": "Cars, specs and prices are sample data.",
     "foot.credits": "Photo credits",
     "foot.cut": "Backgrounds removed for the design.",
     "theme.dark": "Dark mode",
@@ -175,7 +175,7 @@ window.APEX_I18N = {
     "car.details": "الموديل",
     "inv.title": "العربيات المتاحة",
     "inv.sub":
-      "عربيات وأسعار تقريبية للتصميم. هنا هتتحط عربيات المعرض الحقيقية.",
+      "عربيات وأسعار تقريبية.",
     "inv.all": "الكل",
     "inv.sedan": "سيدان",
     "inv.coupe": "كوبيه",
@@ -220,7 +220,7 @@ window.APEX_I18N = {
     "wa.form":
       "أهلا أبيكس أوتو موتورز، اسمي {name}. التليفون: {phone}. مهتم بـ: {car}.",
     "foot.demo":
-      "تصميم تجريبي. العربيات والمواصفات وبيانات التواصل مجرد أمثلة.",
+      "العربيات والمواصفات والأسعار بيانات تجريبية.",
     "foot.credits": "مصادر الصور",
     "foot.cut": "تم حذف خلفيات الصور للتصميم.",
     "theme.dark": "الوضع الداكن",
